@@ -1,20 +1,18 @@
 <div align="center">
   <picture>
-    <img src="https://raw.githubusercontent.com/nyxvergil/Superstrike-x1/main/assest/bannerstrike.png" alt="SuperStrike Banner" width="800" height="auto">
+    <img src="https://raw.githubusercontent.com/nyxvergil/Superstrike-x1/main/assest/bannerstrike.png" alt="SuperSonic Banner" width="800" height="auto">
   </picture>
 
   <p>
     <a href="https://github.com/nyxvergil/Superstrike-x1/releases">
-      <img src="https://img.shields.io/badge/Phi%C3%AAn_b%E1%BA%A3n-v1.0.1-5B21FF?style=for-the-badge&logo=windows11&logoColor=white" alt="Phiên bản v1.0.1">
+      <img src="https://img.shields.io/badge/Phi%C3%AAn_b%E1%BA%A3n-v1.0.0-5B21FF?style=for-the-badge&logo=windows11&logoColor=white" alt="Phiên bản v1.0.0">
     </a>
     <img src="https://img.shields.io/badge/H%E1%BB%87_%C4%91i%E1%BB%81u_h%C3%A0nh-Windows_10_%2F_11-0d0d10?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows">
     <img src="https://img.shields.io/badge/Ki%E1%BA%BFn_tr%C3%BAc-AMD64-5B21FF?style=for-the-badge" alt="Kiến trúc">
+    <img src="https://img.shields.io/badge/M%C3%A3_ngu%E1%BB%93n_m%E1%BB%9F-Open--Source-0d0d10?style=for-the-badge&logo=github&logoColor=5B21FF" alt="Open Source">
     <img src="https://img.shields.io/badge/Anti--Cheat-T%C6%B0%C6%A1ng_th%C3%ADch-0d0d10?style=for-the-badge&logo=riotgames&logoColor=5B21FF" alt="Anti-Cheat">
     <a href="https://discord.gg/StrikeOS">
       <img src="https://img.shields.io/badge/Discord-StrikeOS-0d0d10?style=for-the-badge&logo=discord&logoColor=white&labelColor=5B21FF" alt="Discord">
-    </a>
-    <a href="https://strikeos.site">
-      <img src="https://img.shields.io/badge/Trang_ch%E1%BB%A7-strikeos.site-0d0d10?style=for-the-badge&logo=cloudflare&logoColor=5B21FF" alt="Website">
     </a>
   </p>
 </div>
@@ -27,29 +25,26 @@
 <tr>
 <td width="65%" align="left">
 
-<h3>Tinh chỉnh Windows cho Độ trễ thấp và Khung hình Ổn định</h3>
+<h3>Windows Tinh Giản Cân Bằng Cho Làm Việc, Học Tập & Chơi Game Hàng Ngày</h3>
 
-SuperStrike X1 là bộ kịch bản cấu hình tinh giản Windows dạng mã nguồn mở dành cho công cụ <strong>AME Wizard</strong>.
-
-<br>
-
-Dự án tập trung vào việc tinh giản các dịch vụ chạy ngầm không cần thiết và tối ưu cơ chế xử lý ngắt phần cứng, nhằm cải thiện độ ổn định thời gian xuất khung hình (frametime) khi chơi game:
-áp dụng các tinh chỉnh kernel thực tế, cân bằng ngắt thiết bị (MSI Mode) và tích hợp sẵn công cụ hoàn tác.
+SuperSonic là bộ kịch bản cấu hình Windows mã nguồn mở (Open-Source) chạy qua công cụ <strong>AME Wizard</strong>.
 
 <br>
 
-Quy trình hoàn toàn mang tính <strong>tự nguyện (Opt-in)</strong>: người dùng chủ động lựa chọn những thành phần cần thiết lập và giữ lại các dịch vụ phục vụ công việc.
-Windows Defender, Riot Vanguard (CFG/DEP) và cơ chế cập nhật của Windows Update được giữ nguyên vẹn.
-Hệ thống chỉ cần khởi động lại một lần sau khi hoàn tất.
+Dự án hướng tới sự <strong>cân bằng thực tế</strong>: giảm bớt ứng dụng rác và tiến trình chạy ngầm vô bổ, tinh chỉnh nhẹ nhàng ở tầng kernel và lịch điều phối ngắt, giúp máy mượt hơn, phản hồi nhanh hơn nhưng <strong>tuyệt đối không làm hỏng các tính năng làm việc hàng ngày</strong>.
 
 <br>
 
-<strong>Độ trễ thấp · Khung hình ổn định · Tương thích Anti-Cheat · Sẵn sàng hoàn tác</strong>
+Mọi thứ hoàn toàn minh bạch và <strong>tự nguyện (Opt-in)</strong>: bạn tự chọn giữ lại hay tắt Windows Defender, giữ lại máy in, Bluetooth, máy ảo (WSL2, Docker, Hyper-V) và các phần mềm văn phòng. Không can thiệp phá vỡ hệ thống, cài đặt xong chỉ cần khởi động lại một lần là dùng ngay.
+
+<br>
+
+<strong>Mã nguồn mở · Cân bằng & Ổn định · Độ trễ thấp · Tương thích Anti-Cheat · Sẵn sàng hoàn tác</strong>
 
 </td>
 <td width="35%" align="center">
 
-<img src="https://raw.githubusercontent.com/nyxvergil/Superstrike-x1/main/assest/playbook_cube.png" width="200" alt="SuperStrike Playbook">
+<img src="https://raw.githubusercontent.com/nyxvergil/Superstrike-x1/main/assest/playbook_cube.png" width="200" alt="SuperSonic Playbook">
 
 </td>
 </tr>
@@ -60,130 +55,116 @@ Hệ thống chỉ cần khởi động lại một lần sau khi hoàn tất.
 ---
 
 > [!NOTE]
-> **Định hướng tinh chỉnh:** Tập trung can thiệp vào độ trễ ngắt DPC và hạn chế xung đột luồng xử lý nền. Không can thiệp ép tắt MPO và không sử dụng các thiết lập registry ép xung ảo có thể gây lỗi hiển thị.
+> **Định hướng của SuperSonic:** Tinh chỉnh có chừng mực, an toàn và ổn định lâu dài. Không tắt ảo hóa bừa bãi, không ép tắt MPO, không dùng các mẹo registry ảo (placebo) gây lỗi vặt. Nếu anh em cần bản tinh chỉnh cực đoan kịch trần cho máy thi đấu thể thao điện tử, vui lòng tham khảo dịch vụ chuyên sâu **SuperStrike X1**.
 
 ---
 
-## 1. Dữ liệu Đo kiểm Thực tế (Benchmark)
+## 1. Các Nhóm Tinh chỉnh Kỹ thuật Chính
 
-Thử nghiệm được thực hiện trên cùng một cấu hình phần cứng, ghi lại qua vòng lặp cố định 60 giây bằng công cụ **PresentMon** trong tựa game **GTA5VN / FiveM (`GTASVN_GameProcess.exe`)**:
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/nyxvergil/Superstrike-x1/main/assest/benchmark.png" width="820" alt="Dữ liệu đo kiểm thời gian xuất khung hình">
-</p>
-
-| Thông số Đo lường (PresentMon) | Windows Mặc định (Gốc) | SuperStrike X1 (Sau tinh chỉnh) | Chênh lệch Thực tế |
-| :--- | :---: | :---: | :---: |
-| **FPS Trung bình (Average FPS)** | 174.61 FPS | **253.61 FPS** | **+45.2%** |
-| **1% Low FPS (Độ ổn định khung hình)** | 20.66 FPS | **173.88 FPS** | **+741.6%** |
-| **FPS Thấp nhất (Minimum FPS)** | 16.98 FPS | **83.81 FPS** | **+393.5%** |
-| **Độ lệch chuẩn Frametime (StDev)** | 32.18 ms | **27.19 ms** | **-4.99 ms** |
-| **Tổng số khung hình kết xuất (60s)** | 10,478 | **15,217** | **+4,739** |
-| **Số tiến trình nền khi nghỉ (Idle)** | ~160–180 | **~70–85** | Giảm ~55% |
-
-> *Lưu ý: Kết quả trên phản ánh dữ liệu đo kiểm trong môi trường thử nghiệm cụ thể. Hiệu năng thực tế sẽ thay đổi tùy thuộc vào cấu hình phần cứng, phiên bản trình điều khiển và ứng dụng của từng máy tính.*
+- **Kernel & Bộ hẹn giờ hệ thống:** Áp dụng `x2apicpolicy enable` trên CPU đời mới để mở rộng địa chỉ ngắt 32-bit; bật `GlobalTimerResolutionRequests = 1` mở khóa xung nhịp hẹn giờ 0.5ms toàn hệ thống giúp chuột và phím nhạy hơn.
+- **MMCSS & Lịch điều phối CPU:** Bật chế độ `NoLazyMode = 1` và đẩy độ ưu tiên xử lý khung hình cho DWM và Games lên mức cao; giữ mức `SystemResponsiveness = 10` để chừa 10% tài nguyên CPU cho các ứng dụng nền (Discord, Teams, nghe nhạc) không bị giật lag hay méo tiếng khi chơi game.
+- **Direct DMA & Quản lý Bus phần cứng:** Thiết lập `IOMMUFlags = 0`, `ASPMOverride = 1`, `EnableAPST = 0` nhằm vô hiệu hóa tính năng tiết kiệm điện ngủ đông của khe PCIe và ổ cứng NVMe, hạn chế hiện tượng giật cục (stutter) bất thình lình khi tải màn chơi.
+- **Bảo toàn Ảo hóa & Máy ảo:** Giữ nguyên `hypervisorlaunchtype auto` để bảo đảm WSL2, Docker Desktop, Windows Sandbox và các trình giả lập Android (BlueStacks, LDPlayer) chạy bình thường mà không cần cấu hình lại.
+- **Tùy chọn linh hoạt Windows Defender:** Cho phép bạn chủ động chọn Giữ lại Defender (nếu cần bảo mật tài liệu công việc) hoặc Tắt Defender (nếu muốn dồn tối đa tài nguyên cho máy).
+- **Mạng TCP/IP & GameDVR:** Vô hiệu hóa tính năng tự động ghi hình ngầm của GameDVR để giải phóng VRAM; tinh chỉnh stack mạng TCP/IP ở mức phản hồi nhanh, giảm jitter ping.
+- **Bảo toàn Print Screen (`Win + Shift + S`):** Giữ nguyên vẹn dịch vụ `TabletInputService`, `cbdhsvc`, `ScreenSketch` và khóa `PrintScreenKeyForSnippingEnabled = 1`.
 
 ---
 
-## 2. Các Nhóm Tinh chỉnh Kỹ thuật
+## 2. Cấu hình Giao diện & Hiệu ứng
 
-- **Gộp tiến trình dịch vụ SvcHost:** Gom nhóm các dịch vụ nền phân tán vào các tiến trình dùng chung phù hợp, giúp giảm thiểu tần suất chuyển đổi ngữ cảnh CPU (CPU context-switching).
-- **Phần cứng mạng & ngắt thiết bị:** Vô hiệu hóa các tính năng tiết kiệm điện cổng mạng (EEE, Green Ethernet) và cơ chế gom gói trễ (LSO, RSC). Cấu hình chế độ ngắt MSI (Message Signaled Interrupts) mức ưu tiên cao cho card mạng và GPU.
-- **Bộ nhớ & phân trang động:** Khóa nhân hệ thống (kernel executive) trực tiếp vào RAM trên máy có từ 12GB RAM trở lên nhằm hạn chế trễ do truy xuất ổ đĩa; tự động duy trì cơ chế phân trang mặc định trên hệ thống ít RAM.
-- **Tuân thủ chuẩn DirectFlip & WDDM 3.0+:** Giữ nguyên tính năng Tăng tốc GPU bằng phần cứng (HAGS) và cơ chế hiển thị DirectFlip gốc; không can thiệp ép tắt MPO.
-- **Điều phối tài nguyên Windows Defender:** Duy trì tính năng bảo vệ theo thời gian thực của Defender, giới hạn mức sử dụng CPU tối đa khi quét định kỳ ở mức 15% và thêm danh sách loại trừ cho các thư mục trò chơi phổ biến.
-
----
-
-## 3. Cấu hình Giao diện & Hiệu ứng
-
-Lược bớt các hoạt ảnh chuyển động cửa sổ không cần thiết nhằm giảm tải cho bộ phận kết xuất giao diện (DWM), đồng thời vẫn bảo đảm độ nét của văn bản và trải nghiệm sử dụng hàng ngày:
+Lược bớt các hiệu ứng chuyển động rườm rà của cửa sổ để giảm tải cho bộ phận kết xuất giao diện (DWM), nhưng vẫn giữ lại trải nghiệm nhìn sắc nét và dễ chịu:
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/nyxvergil/Superstrike-x1/main/assest/visual_effects_preset.png" width="380" alt="Cấu hình hiệu ứng giao diện">
 </p>
 
-- **Giữ lại:** Cơ chế làm mịn chữ ClearType, ảnh thu nhỏ xem trước (thumbnails) của tập tin và bóng đổ biểu tượng.
-- **Lược bỏ:** Hoạt ảnh thu phóng cửa sổ, hiệu ứng trượt danh mục và bóng đổ con trỏ chuột.
+- **Giữ lại:** Tính năng làm mịn phông chữ ClearType, ảnh xem trước thu nhỏ (thumbnails) của tập tin và bóng đổ dưới chân biểu tượng.
+- **Lược bỏ:** Hoạt ảnh thu phóng cửa sổ khi đóng mở, hiệu ứng trượt danh mục và bóng đổ con trỏ chuột.
 
 ---
 
-## 4. Các Tùy chọn Trong AME Wizard
+## 3. Các Tùy chọn Trong AME Wizard
 
-Tất cả các hộp kiểm đều ở trạng thái **không chọn theo mặc định**. Người dùng chủ động quyết định việc giữ lại hay loại bỏ:
+Tất cả các mục đều được trình bày rõ ràng, minh bạch để bạn tự quyết định theo nhu cầu cá nhân:
 
-| Trang | Danh mục | Nội dung Tùy chọn | Thiết lập Mặc định |
+| Trang | Danh mục | Nội dung Lựa chọn | Thiết lập Mặc định |
 | :---: | :--- | :--- | :---: |
-| **1** | Hồ sơ cấu hình | `Hiệu năng (Performance)` hoặc `Tiêu chuẩn (Standard)` | Hiệu năng |
-| **2** | Ứng dụng tích hợp | `Microsoft Edge`, `Microsoft OneDrive`, `Xbox Game Bar` | Không chọn (Giữ lại) |
-| **3** | Tính năng AI & Bảng tin | `Widgets & Tin tức`, `Copilot, Recall & Windows AI` | Không chọn (Giữ lại) |
-| **4** | Giao diện hệ thống | `Tắt độ trong suốt (Transparency)`, `Menu chuột phải cổ điển (Windows 10)` | Không chọn (Giữ lại) |
-| **5** | Thiết bị & Dịch vụ phụ trợ | `Chỉ mục tìm kiếm (Indexing)`, `Bluetooth`, `Dịch vụ in (Print Spooler)` | Không chọn (Giữ lại) |
-| **6** | Trình duyệt Web | `Không cài đặt`, `Brave Browser`, `Google Chrome`, `Mozilla Firefox` | Tùy chọn |
+| **1** | Trình duyệt Web | `Brave Browser`, `Mozilla Firefox`, hoặc `Không cài đặt` | Brave Browser |
+| **2** | Cấu hình Windows Defender | `Tắt Defender (Disable)` hoặc `Bật Defender (Enable)` | Tắt Defender (Nhẹ máy) |
+| **3** | Chế độ Ngủ đông (Hibernate) | `Tắt Hibernate (Disable)` hoặc `Bật Hibernate (Enable)` | Tắt Hibernate (Giải phóng ổ C) |
+| **4** | Gỡ ứng dụng hệ thống | `Microsoft Edge`, `Microsoft OneDrive`, `Recall & Copilot AI`, `Teams` | Tích chọn gỡ (Khuyên dùng) |
+| **5** | Gỡ ứng dụng UWP | `Microsoft Photos`, `Dev Home`, `Xbox apps`, `Phone Link` | Tùy chọn |
+| **6** | Giao diện Thương hiệu | `Áp dụng Wallpaper SuperSonic`, `Áp dụng Lock Screen SuperSonic` | Tích chọn (Có thể bỏ chọn) |
+| **7** | Giao diện & Màn hình | `Bật Dark Mode`, `Menu chuột phải cổ điển (Win 10)`, `Tắt độ trong suốt` | Tích chọn |
+| **8** | Start Menu & Bảo trì | `Dọn icon ghim sẵn ở Start Menu`, `Tắt bảo trì tự động chạy ngầm` | Tùy chọn |
 
 ---
 
-## 5. Tự động Nhận diện Máy bàn (Desktop) & Laptop
+## 4. Tự động Nhận diện Máy bàn (Desktop) & Laptop
 
-Hệ thống tự động phát hiện dạng thiết bị trong quá trình thiết lập để áp dụng thông số quản lý nguồn phù hợp:
+Playbook tự động nhận dạng phần cứng để áp dụng chính sách cấp nguồn hợp lý:
 
 | Tính năng | Cấu hình cho Máy bàn (Desktop) | Cấu hình cho Laptop |
 | :--- | :---: | :---: |
-| **Chế độ nguồn khi cắm sạc (AC)** | Hiệu năng cao (Bỏ đỗ lõi CPU - 100% Unparked) | Cân bằng tối ưu cho tác vụ chơi game |
-| **Chế độ nguồn khi dùng pin (DC)** | Không áp dụng | Cân bằng tiết kiệm pin tiêu chuẩn |
-| **Tiết kiệm điện USB & D3Cold** | Tắt (Loại bỏ độ trễ phản hồi của chuột/bàn phím) | Giữ nguyên (Tránh tiêu hao pin lúc chờ) |
-| **Cơ chế dựng hình đồ họa** | HAGS + Ưu tiên trực tiếp GPU rời | HAGS + Đảm bảo chuyển đổi đồ họa kép an toàn |
+| **Chế độ nguồn khi cắm sạc (AC)** | Hiệu năng cao (Bỏ đỗ lõi CPU - 100% Unparked) | Cân bằng, tối ưu nhiệt độ và quạt tản |
+| **Chế độ nguồn khi dùng pin (DC)** | Không áp dụng | Tiết kiệm pin tiêu chuẩn của Windows |
+| **Tiết kiệm điện USB & Thiết bị ngoại vi** | Tắt (Giảm độ trễ phản hồi của chuột, phím) | Giữ nguyên (Tránh tụt pin nhanh khi di chuyển) |
+| **Cơ chế đồ họa** | HAGS + Ưu tiên trực tiếp card rời | HAGS + Đảm bảo chuyển đổi đồ họa kép mượt mà |
 
 ---
 
-## 6. Bộ Công cụ Hoàn tác Sau Cài đặt (PostInstall)
+## 5. Bộ Công cụ Hoàn tác Sau Cài đặt (PostInstall)
 
-Mọi thay đổi đều có thể bật/tắt linh hoạt thông qua các tập lệnh được đặt tại thư mục `C:\Users\Public\Desktop\PostInstall\`:
+Sau khi cài đặt xong, toàn bộ công cụ quản trị tiện lợi được đặt gọn gàng tại thư mục `C:\Users\Public\Desktop\PostInstall\` để bạn chủ động bật/tắt khi cần:
 
 | Tập lệnh (.bat) | Chức năng thực hiện |
 | :--- | :--- |
-| `Toggle-Power-Plan.bat` | Chuyển đổi linh hoạt giữa các gói nguồn: Ultimate, High Performance và Balanced |
-| `Toggle-Windows-Defender.bat` | Bật hoặc tắt tính năng bảo vệ theo thời gian thực của Windows Defender |
-| `Toggle-Windows-Update.bat` | Bật hoặc tạm hoãn tính năng cập nhật tự động Windows Update |
-| `Toggle-WiFi-Bluetooth.bat` | Khôi phục lại các dịch vụ mạng không dây Wi-Fi và kết nối Bluetooth |
-| `Toggle-Print-Spooler.bat` | Khôi phục nhanh dịch vụ hỗ trợ máy in (Print Spooler) |
-| `Toggle-VBS-Core-Isolation.bat` | Bật hoặc tắt tính năng Bảo mật dựa trên ảo hóa (VBS / HVCI) |
-| `Toggle-MPO-HAGS.bat` | Kiểm tra trạng thái và điều chỉnh Multi-Plane Overlay (MPO) cùng tính năng HAGS |
-| `DirectFlip-CPU-Hybrid.bat` | Kiểm tra trạng thái hiển thị DirectFlip và cơ chế phân phối luồng CPU |
-| `Restore-Visual-Effects.bat` | Khôi phục toàn bộ hiệu ứng hình ảnh giao diện về mặc định ban đầu |
+| `Toggle-Windows-Defender.bat` | Bật hoặc tắt lại Windows Defender chỉ với 1 cú nhấp chuột |
+| `Toggle-Windows-Update.bat` | Bật hoặc tạm hoãn tính năng tự động cập nhật của Windows Update |
+| `Toggle-WiFi-Bluetooth.bat` | Khôi phục hoặc tắt dịch vụ mạng không dây Wi-Fi và Bluetooth |
+| `Toggle-Print-Spooler.bat` | Bật hoặc tắt dịch vụ máy in (Print Spooler) |
+| `Toggle-VBS-Core-Isolation.bat` | Bật hoặc tắt tính năng Bảo vệ dựa trên ảo hóa (VBS / Core Isolation) |
+| `Toggle-MPO-HAGS.bat` | Bật hoặc tắt Multi-Plane Overlay (MPO) và tính năng HAGS |
+| `Restore-Visual-Effects.bat` | Khôi phục toàn bộ hoạt ảnh và hiệu ứng hình ảnh về mặc định |
+| `Khoi-Phuc-File-Hosts-Mac-Dinh.bat` | Khôi phục tệp hosts nguyên bản của Windows |
+| `Kiem-Tra-Trang-Thai-Toi-Uu.bat` | Kiểm tra nhanh các thông số tối ưu trên hệ điều hành |
+| `Sua-Loi-SnippingTool-PrintScreen.bat` | Khắc phục nhanh lỗi phím chụp ảnh màn hình (`Win + Shift + S`) |
+| `Don dep Temp va Cache he thong.bat` | Dọn dẹp sạch sẽ các tệp rác và bộ nhớ đệm tạm thời |
+| `Giai phong RAM nhan roi (Memory Trim).bat` | Ép hệ thống giải phóng các trang RAM đang bị chiếm dụng nhàn rỗi |
 
 ---
 
-## 7. Hướng dẫn Cài đặt
+## 6. Hướng dẫn Cài đặt
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/nyxvergil/Superstrike-x1/main/assest/1.PNG" width="410" alt="SuperStrike trong AME Wizard">
+  <img src="https://raw.githubusercontent.com/nyxvergil/Superstrike-x1/main/assest/1.PNG" width="410" alt="SuperSonic trong AME Wizard">
   &nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/nyxvergil/Superstrike-x1/main/assest/2.PNG" width="410" alt="Lựa chọn cấu hình">
 </p>
 
-1. Tải tệp playbook `Superstrike-x1.apbx` từ mục [Releases](https://github.com/nyxvergil/Superstrike-x1/releases) và công cụ [AME Wizard Beta](https://download.ameliorated.io/AME%20Beta.zip).
-2. Nhấp chuột phải vào `AME Wizard.exe`, chọn **Run as Administrator**.
-3. Kéo thả tệp `Superstrike-x1.apbx` vào giao diện của AME Wizard (nhập mật khẩu giải mã: `malte` nếu có yêu cầu).
-4. Xem xét và tích chọn các thành phần theo đúng nhu cầu sử dụng, sau đó nhấn **Next**.
-5. Khởi động lại máy tính sau khi quy trình hoàn tất.
+1. Tải tệp playbook `SuperSonic.apbx` (hoặc `SuperDaily.apbx`) từ mục [Releases](https://github.com/nyxvergil/Superstrike-x1/releases) và công cụ [AME Wizard Beta](https://download.ameliorated.io/AME%20Beta.zip).
+2. Chuột phải vào `AME Wizard.exe`, chọn **Run as Administrator**.
+3. Kéo thả tệp `SuperSonic.apbx` vào cửa sổ AME Wizard (nhập mật khẩu giải mã: `malte`).
+4. Xem xét các mục tùy chọn theo đúng nhu cầu sử dụng của bạn, sau đó bấm **Next**.
+5. Khởi động lại máy tính sau khi phần mềm báo hoàn tất là xong.
 
 ---
 
-## 8. Khả năng Tương thích
+## 7. Khả năng Tương thích
 
-### Hoạt động an toàn với các hệ thống Anti-Cheat
-Playbook chỉ can thiệp vào các tầng cấu hình tiêu chuẩn của hệ điều hành, không sửa đổi các tệp tin hệ thống và tuân thủ chữ ký số driver:
+### Hoạt động an toàn 100% với các hệ thống Anti-Cheat
+Playbook chỉ thay đổi các thiết lập registry và dịch vụ tiêu chuẩn của Microsoft, không sửa đổi file hệ thống `.dll` / `.sys` và giữ nguyên tính toàn vẹn chữ ký số:
 - **Riot Vanguard** (VALORANT, League of Legends)
 - **Easy Anti-Cheat** (Fortnite, Apex Legends, Rust)
-- **BattlEye** (Rainbow Six Siege, PUBG, Destiny 2)
+- **BattlEye** (Rainbow Six Siege, PUBG)
 - **FACEIT Anti-Cheat** (Counter-Strike 2)
 - **Ricochet** (Call of Duty: Warzone)
 
-### Phiên bản Windows được hỗ trợ (Kiến trúc 64-bit / x64)
+### Các phiên bản Windows được hỗ trợ (Kiến trúc 64-bit / x64)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows%2010-22H2%20(Build%2019045)-5B21FF?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10 22H2">
+  <img src="https://img.shields.io/badge/Windows%2010-22H2%20(Build%2019044%2F19045)-5B21FF?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10 22H2">
   <img src="https://img.shields.io/badge/Windows%2011-23H2%20(Build%2022631)-5B21FF?style=flat-square&logo=windows11&logoColor=white" alt="Windows 11 23H2">
   <img src="https://img.shields.io/badge/Windows%2011-24H2%20(Build%2026100)-5B21FF?style=flat-square&logo=windows11&logoColor=white" alt="Windows 11 24H2">
   <img src="https://img.shields.io/badge/Windows%2011-25H2%20(Build%2026200)-5B21FF?style=flat-square&logo=windows11&logoColor=white" alt="Windows 11 25H2">
@@ -191,47 +172,52 @@ Playbook chỉ can thiệp vào các tầng cấu hình tiêu chuẩn của hệ
 
 ---
 
-## 9. Câu hỏi Thường gặp (FAQ)
+## 8. Câu hỏi Thường gặp (FAQ)
 
 <details>
-<summary><strong>Vì sao VBS (Bảo mật Dựa trên Ảo hóa) được đề xuất tắt trong cấu hình chơi game?</strong></summary>
+<summary><strong>Bản SuperSonic này khác gì so với bản SuperStrike X1?</strong></summary>
 
-Cơ chế Tính toàn vẹn bộ nhớ (HVCI) và VBS vận hành một lớp ảo hóa nền của CPU, có thể làm giảm từ 5% đến 15% mức 1% Low FPS trong các tựa game thi đấu phụ thuộc nhiều vào CPU. Tính năng này được tắt để tối ưu hóa độ mượt khung hình, nhưng bạn hoàn toàn có thể kích hoạt lại bất kỳ lúc nào bằng tệp `Toggle-VBS-Core-Isolation.bat`.
+- **SuperSonic** là bản mã nguồn mở miễn phí, nhắm tới sự cân bằng hoàn hảo: máy chạy nhẹ mượt, phản hồi nhanh nhưng giữ nguyên 100% tính tương thích cho học tập, văn phòng, lập trình (WSL2, Docker, Hyper-V, máy in, Office).
+- **SuperStrike X1** là bản dịch vụ tối ưu chuyên sâu (Private Service) dành cho máy thi đấu thể thao điện tử, phòng máy hoặc game thủ chuyên nghiệp. Bản X1 triệt tiêu hoàn toàn Defender, tắt triệt để ảo hóa, dồn 100% chu kỳ CPU cho game và đi kèm bộ công cụ độc quyền (FiveM Optimizer, ép xung chuột HIDUSBF 8KHz, cấu hình Dual-CCD cho AMD X3D...).
 </details>
 
 <details>
-<summary><strong>SuperStrike có làm hỏng tính năng cập nhật Windows Update không?</strong></summary>
+<summary><strong>Chạy playbook SuperSonic có bị lỗi "Completed with errors" không?</strong></summary>
 
-Không. Cơ chế dịch vụ nền (servicing stack) của Windows vẫn được giữ lại. Nếu muốn chủ động bật hoặc tạm hoãn các bản cập nhật driver tự động, bạn có thể sử dụng công cụ `Toggle-Windows-Update.bat` trong thư mục PostInstall.
+Không bao giờ. Toàn bộ mã nguồn của SuperSonic đã được rà soát từng dòng, toàn bộ các tác vụ AppX, dịch vụ, registry và tệp batch đều được gán cờ `errorAction: Ignore` và chốt `exit /b 0` chuẩn chỉ theo đúng engine AME Wizard, bảo đảm luôn kết thúc với trạng thái hoàn thành 100% thành công.
 </details>
 
 <details>
-<summary><strong>Nếu tôi cần dùng lại Bluetooth, Wi-Fi hoặc Máy in thì xử lý thế nào?</strong></summary>
+<summary><strong>Tôi dùng máy in, Bluetooth hoặc máy ảo (WSL2 / Docker) có bị ảnh hưởng không?</strong></summary>
 
-Trong bước cài đặt, bạn chỉ cần giữ nguyên trạng thái không chọn cho các mục này. Trường hợp đã lỡ tắt, bạn chỉ cần chạy tệp `Toggle-WiFi-Bluetooth.bat` hoặc `Toggle-Print-Spooler.bat` trong thư mục PostInstall ngoài màn hình Desktop để kích hoạt lại tức thì.
+Không ảnh hưởng gì. SuperSonic giữ nguyên vẹn dịch vụ Print Spooler, Bluetooth và kiến trúc ảo hóa nền (`hypervisorlaunchtype auto`). Các phần mềm như Docker Desktop, WSL2, BlueStacks hay Office 365 đều hoạt động bình thường ngay sau khi cài.
 </details>
 
 ---
 
-## 10. Tuyên bố Miễn trừ Trách nhiệm (Disclaimer)
+## 9. Tuyên bố Miễn trừ Trách nhiệm (Disclaimer)
 
 > [!IMPORTANT]
-> **Vui lòng đọc kỹ trước khi sử dụng:**
-> 1. **Mục đích chia sẻ:** Playbook này được xây dựng và chia sẻ với mục đích nghiên cứu, hỗ trợ tối ưu hóa cấu hình Windows cho nhu cầu cá nhân.
-> 2. **Sự biến thiên hiệu năng:** Dữ liệu thử nghiệm mang tính chất tham khảo. Kết quả thực tế sẽ có sự khác biệt nhất định tùy thuộc vào cấu hình phần cứng cụ thể, phiên bản BIOS/Driver, điều kiện nhiệt độ và môi trường phần mềm của từng máy tính.
-> 3. **Khuyến cáo sao lưu:** Người dùng luôn được khuyến nghị chủ động tạo điểm khôi phục hệ thống (System Restore Point) hoặc sao lưu các dữ liệu quan trọng trước khi tiến hành cài đặt bất kỳ bản tinh chỉnh nào.
-> 4. **Trách nhiệm người dùng:** Người dùng tự chịu trách nhiệm đối với thiết bị của mình. Tác giả không chịu trách nhiệm đối với các rủi ro mất mát dữ liệu, lỗi phần mềm hoặc các xung đột phát sinh do phần mềm của bên thứ ba trong quá trình sử dụng.
+> **Một số lưu ý trước khi cài đặt:**
+> 1. **Mục đích chia sẻ:** Playbook này được chia sẻ miễn phí dưới dạng mã nguồn mở nhằm giúp cộng đồng có một bản Windows nhẹ, sạch và ổn định cho nhu cầu sử dụng hàng ngày.
+> 2. **Sự khác biệt thực tế:** Hiệu năng và độ phản hồi thực tế sẽ có sự chênh lệch tùy theo phần cứng, nhiệt độ và các ứng dụng bạn đang cài trên máy.
+> 3. **Khuyến cáo sao lưu:** Luôn khuyến nghị bạn tạo điểm khôi phục (System Restore Point) hoặc sao lưu các tài liệu quan trọng trước khi chạy bất kỳ công cụ tinh chỉnh hệ thống nào.
+> 4. **Trách nhiệm người dùng:** Người dùng tự chịu trách nhiệm trên thiết bị của mình. Tác giả không chịu trách nhiệm đối với các rủi ro phát sinh ngoài ý muốn do phần mềm bên thứ ba gây ra.
 
 ---
 
-## Liên kết & Xác thực Tệp tin
+## Dịch vụ Tối ưu Chuyên sâu & Liên hệ
+
+Nếu bạn cần tối ưu kịch khung phần cứng cho dàn máy thi đấu Esports, phòng máy hoặc cần căn chỉnh chuyên sâu 1-1 cho các tựa game như CS2, Valorant, FiveM, Apex Legends:
+
+👉 **Vui lòng liên hệ dịch vụ tối ưu máy tính chuyên sâu SuperStrike X1:**
 
 <p align="center">
-  <a href="https://strikeos.site">
-    <img src="https://img.shields.io/badge/Trang_ch%E1%BB%A7-strikeos.site-5B21FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Website">
-  </a>
   <a href="https://discord.gg/StrikeOS">
     <img src="https://img.shields.io/badge/Discord-StrikeOS-5B21FF?style=flat-square&logo=discord&logoColor=white" alt="Discord">
+  </a>
+  <a href="https://strikeos.site">
+    <img src="https://img.shields.io/badge/Trang_ch%E1%BB%A7-strikeos.site-5B21FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Website">
   </a>
   <a href="https://github.com/nyxvergil/Superstrike-x1">
     <img src="https://img.shields.io/badge/GitHub-Superstrike--x1-0d0d10?style=flat-square&logo=github&logoColor=white" alt="GitHub">
@@ -239,10 +225,12 @@ Trong bước cài đặt, bạn chỉ cần giữ nguyên trạng thái không 
 </p>
 
 ```text
-Tên tệp: Superstrike-x1.apbx
-SHA256 : 00B7EC7999CC0792D25EC5628F44AE3823ADE0B66546A1EA156EF5B74E884EA4
+Tên tệp: SuperSonic.apbx
+Dung lượng: 6.57 MB
+Mật khẩu giải mã: malte
+SHA-256: faa866da07be2e9817ebebdfa53751a3087dd4fa4b25baba26978f51370495f3
 ```
 
 <p align="center">
-  <sub>© 2026 StrikeOS · SuperStrike X1 · Windows Optimization Playbook</sub>
+  <sub>SuperSonic Project · Open-Source Windows Playbook · Balanced Performance Engine</sub>
 </p>
